@@ -6,7 +6,7 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const App = () =>{
   return (
-    <div className="text-3xl text-indigo-300 flex-center">
+    <div className="text-3xl h-screen text-indigo-300 flex-center">
       ABCD
     </div>
   )
