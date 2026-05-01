@@ -1,14 +1,15 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import SplitText from "gsap/SplitText";
+import Navbar from "./Components/Navbar";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
 const App = () =>{
   return (
-    <div className="text-3xl h-screen text-indigo-300 flex-center">
-      ABCD
-    </div>
+    <main>
+      <Navbar />
+    </main>
   )
 }
 
