@@ -18,7 +18,7 @@ const Navbar = () => {
       { backgroundColor: "transparent" },
       {
         backgroundColor: "#00000050",
-        backgroundFilter: "blurr(10px)",
+        filter: "blurr(10px)",
         duration: 1,
         ease: "power1.inOut",
       },
