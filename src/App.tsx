@@ -6,6 +6,7 @@ import Hero from './Components/Hero'
 import Cocktails from "./Components/Cocltails";
 import About from "./Components/About";
 import Art from "./Components/Art";
+import Menu from "./Components/Menu";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -17,6 +18,7 @@ const App = () =>{
       <Cocktails />
       <About />
       <Art />
+      <Menu />
     </main>
   )
 }
